@@ -8,3 +8,7 @@ A design concept for a group website, inspired by the structure of tata.com. Not
 - `/key-segments/` — Industrial, consumer electronics and semiconductors
 
 Content lives in `assets/js/data.js`; shared layout in `assets/css/site.css` and `assets/js/site.js`.
+
+## Agency-asset edition
+
+`/v2/` is the same Tata-style concept rebuilt with the images and films from the agency drafts (shaily.naked.dev and innovations.naked.dev). Images load from the agency's image CDN and films from Vimeo, so this edition depends on those staying online.
