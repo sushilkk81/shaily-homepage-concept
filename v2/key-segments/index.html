@@ -131,7 +131,7 @@
   $('#reasons').innerHTML=REASONS.map(function(r,i){return '<button class="reason" data-i="'+i+'"><b>0'+(i+1)+'</b><h4>'+r[0]+'</h4></button>'}).join('');
   $$('.reason').forEach(function(b){b.onclick=function(){var i=+b.dataset.i,r=REASONS[i];RP.open({img:REASON_IMG[i],eyebrow:'Why Shaily · 0'+(i+1),title:r[0],html:'<p>'+r[1]+'</p>',chips:i===1?CERTS:null})}});
   $('#filmPoster').src=IMG('nk75');
-  $('#apps').innerHTML=APPLICATIONS.map(function(a,i){return '<button class="app" data-a="'+i+'" style="background-image:url('+IMG(a.img)+')"><span class="more"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span><h3>'+a.title+'</h3><p>'+a.text+'</p></button>'}).join('');
+  $('#apps').innerHTML=APPLICATIONS.map(function(a,i){return '<button class="app" data-a="'+i+'" style="background-image:url('+IMG(a.img)+')"><span class="more"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span><span class="acap"><h3>'+a.title+'</h3><p>'+a.text+'</p></span></button>'}).join('');
   function openApp(i){var a=APPLICATIONS[i];RP.open({img:a.img,gallery:a.gallery,eyebrow:'Key Segments · Applications',title:a.title,html:'<p>'+a.text+'</p>',ctas:[{label:'Discuss a part',href:'mailto:sales@shaily.com?subject='+encodeURIComponent(a.title)}],prev:function(){openApp((i-1+APPLICATIONS.length)%APPLICATIONS.length)},next:function(){openApp((i+1)%APPLICATIONS.length)}})}
   SH.$$('[data-a]').forEach(function(b){b.onclick=function(){openApp(+b.dataset.a)}});
   capExplorer($('#capKey'),CAP_KEY);

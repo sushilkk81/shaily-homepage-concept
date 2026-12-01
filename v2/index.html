@@ -101,7 +101,7 @@
   <div class="wrap">
     <div class="sec-head reveal"><div><div class="eyebrow">Sustainability</div><h2>Zero-defect products, near-zero footprint</h2></div><p>Renewable power, recycled polymers, water stewardship and safe, inclusive workplaces.</p></div>
     <div class="sus">
-      <div class="sus-hero reveal" id="susHero"><div class="eyebrow">Our ambition</div><h3>Greener growth, engineered in</h3><p>Bio-based and recycled polymers, lower material intensity and low-carbon manufacturing — without giving up a single micron of tolerance.</p></div>
+      <div class="sus-hero reveal" id="susHero"><div class="sus-cap"><div class="eyebrow">Our ambition</div><h3>Greener growth, engineered in</h3><p>Bio-based and recycled polymers, lower material intensity and low-carbon manufacturing — without giving up a single micron of tolerance.</p></div></div>
       <div class="reveal">
         <div class="sus-grid" id="susGrid"></div>
         <div class="certs" id="certs"></div>
@@ -195,7 +195,7 @@
   var HS=['nk86','nk4','nk5'];HS.forEach(function(k,i){$('#hs'+i).style.backgroundImage='url('+IMG(k)+')'});
   $('#hs0').insertAdjacentHTML('beforeend','<div class="slide-vid on" style="opacity:1"><iframe src="https://player.vimeo.com/video/'+VIMEO.header+'?background=1&autoplay=1&loop=1&muted=1&dnt=1" allow="autoplay" title="Shaily Innovations film" tabindex="-1"></iframe></div>');
   /* films */
-  $('#filmGrid').innerHTML=FILMS.map(function(f){return '<button class="film" data-short="'+f.id+'" style="background-image:url('+IMG(f.img)+')"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="ftag">'+f.tag+'</span><h3>'+f.title+'</h3><span class="len">'+f.len+'</span></button>'}).join('');
+  $('#filmGrid').innerHTML=FILMS.map(function(f){return '<button class="film" data-short="'+f.id+'" style="background-image:url('+IMG(f.img)+')"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="fcap"><span class="ftag">'+f.tag+'</span><h3>'+f.title+'</h3><span class="len">'+f.len+'</span></span></button>'}).join('');
   /* photo strips */
   function strip(el,set,fn){el.innerHTML=set.map(function(x,i){return '<button data-i="'+i+'" style="background-image:url('+IMG(x.src)+')" aria-label="'+x.cap+'"></button>'}).join('');SH.$$('button',el).forEach(function(b){b.onclick=function(){fn?fn(+b.dataset.i):LB.open(set,+b.dataset.i)}})}
   strip($('#herStrip'),[{src:'nk79',cap:'Our campus near Vadodara'},{src:'nk75',cap:'A legacy of excellence'},{src:'nk76',cap:'Certified to lead, committed to excel'},{src:'nk10',cap:'Teams across India and the UK'}]);

@@ -125,6 +125,10 @@
   $('.rp-x', rp).addEventListener('click', RP.close);
   rp.addEventListener('click', function (e) { if (e.target === rp) RP.close(); });
   window.RP = RP;
+  /* header shadow on scroll + reading progress */
+  (function () { var h = $('#site-header'); if (!h) return; h.insertAdjacentHTML('beforeend', '<div class="sprog" aria-hidden="true"><i></i></div>'); var bar = $('.sprog i', h);
+    function upd() { var y = scrollY, H = document.documentElement.scrollHeight - innerHeight; h.classList.toggle('scrolled', y > 10); bar.style.width = (H > 0 ? Math.min(100, y / H * 100) : 0) + '%'; }
+    addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd(); })();
 
   /* shared pop-up builders */
   window.openBusiness = function (id) {
