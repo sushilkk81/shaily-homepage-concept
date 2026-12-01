@@ -621,6 +621,7 @@ p,li{text-wrap:pretty}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 /* ---------- Responsive ---------- */
 @media (max-width:1100px){
+  .ghero::after{width:100%;background:rgba(27,94,115,.78)}
   .nav-links{display:none}
   .phero-grid,.capx-body,.qgrid,.careers2,.cgrid2,.sus,.heritage,.nums-duo,.segpanel{grid-template-columns:1fr}
   .stage{height:460px}
